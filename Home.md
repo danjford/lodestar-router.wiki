@@ -10,8 +10,8 @@ _A standalone router, which will also used within the lodestar MVC._
 
 ## Navigation
 
-- [Using the Router](https://github.com/danjford/lodestar-router/wiki/create)
-- [Configurations](https://github.com/danjford/lodestar-router/wiki/config)
-- [Tests](https://github.com/danjford/lodestar-router/wiki/tests)
-- [Building the project](https://github.com/danjford/lodestar-router/wiki/build)
-- [Contributing](https://github.com/danjford/lodestar-router/wiki/contributing)
+- [Using the Router](https://github.com/danjford/lodestar-router/wiki/Using-the-Router)
+- [Configurations](https://github.com/danjford/lodestar-router/wiki/Configurations)
+- [Tests](https://github.com/danjford/lodestar-router/wiki/Tests)
+- [Building the project](https://github.com/danjford/lodestar-router/wiki/Building)
+- [Contributing](https://github.com/danjford/lodestar-router/wiki/Contributing)
